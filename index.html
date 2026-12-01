@@ -154,7 +154,7 @@ const BIJOUX=['coeur','boule','bonbon','etoile','sucette','sapin','coeur','cloch
 const GEMMES=['rubis','emeraude','saphir','amethyste','diamant'];
 
 // MODE TEST : autorisé jusqu'à la mise en production (« fin des tests ») -> passer à false
-const TEST_AUTORISE=true;
+const TEST_AUTORISE=false;
 const P=new URLSearchParams(location.search);
 const TEST=TEST_AUTORISE&&P.has('test');
 const maintenant=()=>TEST&&P.get('date')?new Date(P.get('date')+'T12:00'):new Date();

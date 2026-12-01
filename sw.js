@@ -1,5 +1,5 @@
 // Calendrier des enfants 2026 — fonctionnement hors ligne
-const VERSION='enfants2026-v2';
+const VERSION='enfants2026-v3';
 const FICHIERS=['./','index.html','papier.jpg','manifest.webmanifest','icone-192.png','icone-512.png','icone-180.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(VERSION).then(c=>c.addAll(FICHIERS)));self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith('enfants2026')&&n!==VERSION).map(n=>caches.delete(n)))));self.clients.claim()});
